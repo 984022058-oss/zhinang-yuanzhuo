@@ -1,0 +1,16 @@
+# 环境与密钥
+.env
+.env.*
+*.key
+*.pem
+
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# 运行时
+.workbuddy/
+node_modules/
+__pycache__/
